@@ -21,7 +21,7 @@ function setupMegaMenu(){
  first.innerHTML='المنتجات ▾';
  wrap.insertAdjacentHTML('beforeend',`<div class="mega-menu"><div class="container mega-inner">
  <div class="mega-col"><h4>مكاتب وشركات</h4><a href="products.html?category=office&sub=desk">أطقم مكتب</a><a href="products.html?category=office&sub=organizer">منظمات مكتب</a></div>
-<div class="mega-col"><h4>ديكور منزل</h4><a href="products.html?category=decor&sub=incense">مباخر</a><a href="products.html?category=decor&sub=quran">حوامل مصحف</a><a href="products.html?category=decor&sub=wall">ديكور حائط</a></div>
+<div class="mega-col"><h4>ديكور منزل</h4><a href="products.html?category=decor&sub=incense">مباخر</a><a href="products.html?category=decor&sub=quran">حوامل مصحف</a><a href="products.html?category=decor&sub=wall">ديكور حائط</a><a href="products.html?category=decor&sub=lamp">أبليك وإضاءة</a><a href="products.html?category=decor&sub=tissue">علب مناديل وهدايا</a></div>
  </div></div>`);
 }
 document.addEventListener('DOMContentLoaded',setupMegaMenu);
